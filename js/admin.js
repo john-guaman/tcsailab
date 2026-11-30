@@ -139,8 +139,8 @@
 
   /* ---------- acceso (login de administrador) ---------- */
   function brandHeader() {
-    return '<header class="topbar"><a class="brand" href="./"><img class="tata" src="assets/tata-logo.svg" alt="Tata"><span class="sep"></span>' +
-      '<img class="tcs" src="assets/tcs-logo.svg" alt="Tata Consultancy Services"></a><strong style="font-size:15px;color:var(--ink-2)">Panel de facultad</strong></header>';
+    return '<header class="topbar"><a class="brand" href="./"><img class="tcs" src="assets/tcs-logo.svg" alt="Tata Consultancy Services"></a>' +
+      '<strong style="font-size:15px;color:var(--ink-2)">Panel de facultad</strong><div class="spacer"></div><img class="tata" src="assets/tata-logo.svg" alt="Tata"></header>';
   }
   function showGate(msg) {
     var old = $('gate'); if (old) old.remove();

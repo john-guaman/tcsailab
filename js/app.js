@@ -210,10 +210,6 @@
     if (!d) return;
     var site = d.site || {}, title = site.title || 'TCS AI Lab';
     document.title = title;
-    var h1 = $('siteTitle');
-    h1.textContent = '';
-    if (/^TCS\s+/i.test(title)) { h1.appendChild(document.createTextNode('TCS ')); h1.appendChild(h('span', { text: title.replace(/^TCS\s+/i, '') })); }
-    else h1.textContent = title;
     $('siteSubtitle').textContent = site.subtitle || '';
     $('footerText').textContent = site.footer || 'Tata Consultancy Services';
     $('updated').textContent = (site.updated ? 'Actualizado: ' + T.fmtLocal(T.parts(new Date(site.updated), site.timezone || T.DEFAULT_TZ).local) : '') +
