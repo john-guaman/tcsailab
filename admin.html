@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Panel de facultad - TCS AI Lab</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" title="Ver el sitio público">
+      <img class="tata" src="assets/tata-logo.svg" alt="Tata">
+      <span class="sep" aria-hidden="true"></span>
+      <img class="tcs" src="assets/tcs-logo.svg" alt="Tata Consultancy Services">
+    </a>
+    <strong style="font-size:15px;color:var(--ink-2)">Panel de facultad</strong>
+    <div class="spacer"></div>
+    <span id="statusPill" class="pill">Cargando...</span>
+    <div class="btns" id="topBtns"></div>
+  </header>
+
+  <div class="admin-body">
+    <aside class="side">
+      <h3>Clases</h3>
+      <ul id="classList"></ul>
+      <button class="btn" id="btnNew" type="button" style="width:100%;justify-content:center"></button>
+      <h3 style="margin-top:22px">Sitio</h3>
+      <button class="btn ghost" id="btnSite" type="button" style="width:100%;justify-content:flex-start"></button>
+      <button class="btn ghost" id="btnGh" type="button" style="width:100%;justify-content:flex-start"></button>
+      <h3 style="margin-top:22px">Accesos</h3>
+      <button class="btn ghost" id="btnUsers" type="button" style="width:100%;justify-content:flex-start"></button>
+      <button class="btn ghost" id="btnPass" type="button" style="width:100%;justify-content:flex-start"></button>
+      <button class="btn ghost" id="btnOut" type="button" style="width:100%;justify-content:flex-start"></button>
+    </aside>
+    <main class="editor" id="editor"></main>
+  </div>
+
+  <input type="file" id="fileIn" hidden>
+  <div id="modalRoot"></div>
+  <div class="toasts" id="toasts"></div>
+  <script src="js/lib.js"></script>
+  <script src="js/crypto.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

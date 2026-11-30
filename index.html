@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>TCS AI Lab</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="previewBanner" class="banner-preview" hidden>Vista previa: así lo verán los estudiantes. Los cambios aún no están publicados.</div>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="TCS AI Lab">
+      <img class="tata" src="assets/tata-logo.svg" alt="Tata">
+      <span class="sep" aria-hidden="true"></span>
+      <img class="tcs" src="assets/tcs-logo.svg" alt="Tata Consultancy Services">
+    </a>
+    <div class="spacer"></div>
+    <div class="clock" id="clock" title="Hora de referencia del laboratorio" hidden></div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Tata Consultancy Services</p>
+      <h1 id="siteTitle">TCS <span>AI Lab</span></h1>
+      <p id="siteSubtitle">Acceso restringido a participantes</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="login" class="auth-card" hidden>
+      <h2>Iniciar sesión</h2>
+      <p class="hint" style="margin:0 0 16px">El material de las sesiones está cifrado y solo se muestra a participantes autorizados.</p>
+      <form id="loginForm" autocomplete="on">
+        <div class="row"><label class="f">Usuario
+          <input type="text" id="lUser" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></label></div>
+        <div class="row"><label class="f">Clave
+          <input type="password" id="lPass" name="password" autocomplete="current-password" required></label></div>
+        <label class="switch" style="margin:2px 0 14px"><input type="checkbox" id="lRem" checked><span class="track"></span>
+          <span style="font-size:14px">Mantener la sesión en este equipo</span></label>
+        <p id="lErr" class="auth-err" role="alert" hidden></p>
+        <button class="btn primary" id="lBtn" type="submit" style="width:100%;justify-content:center">Entrar</button>
+      </form>
+      <p class="hint" style="margin:14px 0 0;text-align:center"><a href="admin.html">Acceso de facilitadores</a></p>
+    </section>
+
+    <div id="app" hidden>
+      <div class="toolbar" id="toolbar" hidden>
+        <label class="search" id="searchBox"></label>
+        <nav class="chips" id="chips" aria-label="Clases"></nav>
+      </div>
+      <div id="content" aria-live="polite"></div>
+    </div>
+    <div id="boot" class="empty"><p>Cargando...</p></div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span id="footerText">Tata Consultancy Services</span>
+      <span id="updated"></span>
+    </div>
+  </footer>
+
+  <div class="toasts" id="toasts"></div>
+  <script src="js/lib.js"></script>
+  <script src="js/crypto.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
