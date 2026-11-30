@@ -301,3 +301,18 @@ input:focus, select:focus, textarea:focus { outline: 0; border-color: var(--acce
 .filechip { display: flex; align-items: center; gap: 10px; border: 1px solid var(--line-2); border-radius: 10px; padding: 8px 12px; background: #fff; font-size: 14px; }
 .filechip span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lock { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--ok); font-weight: 600; }
+
+/* ---------- fondo de login (foto translucida) ---------- */
+body:has(#login:not([hidden])),
+.gate {
+  background:
+    linear-gradient(180deg, rgba(7, 11, 31, .72) 0%, rgba(10, 21, 52, .6) 55%, rgba(7, 11, 31, .78) 100%),
+    url(../assets/login-bg.jpg) center / cover no-repeat fixed;
+  background-color: #0a1534;
+}
+body:has(#login:not([hidden])) .container { padding-top: 56px; padding-bottom: 72px; }
+body:has(#login:not([hidden])) .auth-card,
+.gate .auth-card { background: rgba(255, 255, 255, .95); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border-color: rgba(255, 255, 255, .5); box-shadow: 0 24px 70px rgba(0, 0, 0, .45); }
+body:has(#login:not([hidden])) .auth-card { margin-top: 0; }
+body:has(#login:not([hidden])) footer, body:has(#login:not([hidden])) .footer { color: #b9c6ea; }
+.gate .topbar { background: #fff; }
